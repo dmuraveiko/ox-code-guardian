@@ -1,0 +1,54 @@
+{
+  "synthetic": true,
+  "limitMiB": 200,
+  "parserRuns": [
+    {
+      "mode": "stream-to-counting-sink",
+      "node": "v24.24.0",
+      "reportBytes": 524288087,
+      "criticalPercent": 0,
+      "processed": 512000,
+      "criticalCount": 0,
+      "durationMs": 2580,
+      "mibPerSecond": 193.8,
+      "peakRssMiB": 78.77,
+      "sampledPeakHeapMiB": 11.02
+    },
+    {
+      "mode": "stream-to-counting-sink",
+      "node": "v24.24.0",
+      "reportBytes": 524288087,
+      "criticalPercent": 100,
+      "processed": 512000,
+      "criticalCount": 512000,
+      "durationMs": 3899,
+      "mibPerSecond": 128.24,
+      "peakRssMiB": 78.7,
+      "sampledPeakHeapMiB": 11.96
+    }
+  ],
+  "http": {
+    "sizeMiB": 500,
+    "criticalPercent": 1,
+    "processed": 512000,
+    "criticalCount": 5120,
+    "elapsedMs": 14728,
+    "sampledPeakBytes": {
+      "app": {
+        "samples": 42,
+        "current": 208973824,
+        "anon": 65732608,
+        "file": 149913600
+      },
+      "worker": {
+        "samples": 42,
+        "current": 208670720,
+        "anon": 67018752,
+        "file": 145342464
+      }
+    }
+  },
+  "cleaned": true,
+  "oomEventsDelta": 0,
+  "restartsDelta": 0
+}

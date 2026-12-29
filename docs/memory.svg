@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="270" viewBox="0 0 760 270" role="img" aria-labelledby="title description">
+  <title id="title">Peak process memory by input size</title>
+  <desc id="description">RSS remained between 81 and 84 MiB while inputs increased from 100 MiB to 5 GiB.</desc>
+  <rect width="760" height="270" rx="14" fill="#101c33"/>
+  <g fill="#e1ebff" font-family="system-ui,sans-serif" font-size="15">
+    <text x="30" y="38" font-size="20" font-weight="650">Peak RSS by report size</text>
+    <text x="730" y="38" text-anchor="end" fill="#acc0de">10% critical · Node.js 24.12.0</text>
+    <g stroke="#324665"><path d="M145 64V223 M270 64V223 M395 64V223 M520 64V223 M645 64V223"/></g>
+    <g fill="#5edbc9">
+      <rect x="145" y="72" width="409.85" height="21" rx="4"/>
+      <rect x="145" y="112" width="418.85" height="21" rx="4"/>
+      <rect x="145" y="152" width="417.65" height="21" rx="4"/>
+      <rect x="145" y="192" width="405.45" height="21" rx="4"/>
+    </g>
+    <g text-anchor="end">
+      <text x="125" y="88">100 MiB</text><text x="125" y="128">500 MiB</text>
+      <text x="125" y="168">1 GiB</text><text x="125" y="208">5 GiB</text>
+      <text x="730" y="88">81.97 MiB</text><text x="730" y="128">83.77 MiB</text>
+      <text x="730" y="168">83.53 MiB</text><text x="730" y="208">81.09 MiB</text>
+    </g>
+    <g text-anchor="middle" fill="#acc0de" font-size="13">
+      <text x="145" y="245">0</text><text x="270" y="245">25</text>
+      <text x="395" y="245">50</text><text x="520" y="245">75</text><text x="645" y="245">100 MiB</text>
+    </g>
+  </g>
+</svg>
